@@ -1,5 +1,7 @@
 # UniPath
 
+Built by [Mazhar Guftar](https://github.com/mazharguftar).
+
 UniPath helps students applying to Pakistani universities compare admission requirements, calculate merit using university-specific formulas, and practise for entry tests. The Next.js frontend connects to a Flask API backed by PostgreSQL.
 
 **Who is it for?**
