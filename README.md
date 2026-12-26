@@ -1,23 +1,6 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js" />
-  <img src="https://img.shields.io/badge/Flask-3.0-blue?style=for-the-badge&logo=flask" />
-  <img src="https://img.shields.io/badge/Supabase-PostgreSQL-green?style=for-the-badge&logo=supabase" />
-  <img src="https://img.shields.io/badge/Vercel-Deployed-black?style=for-the-badge&logo=vercel" />
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" />
-</p>
+# UniPath
 
-<h1 align="center">🎓 UniPath</h1>
-<p align="center"><strong>Pakistan's most comprehensive university admission & entry test preparation platform</strong></p>
-<p align="center">
-  Helping Pakistani students navigate admissions, predict merit, discover scholarships,<br/>
-  and prepare for ECAT, MDCAT, NET, NAT — all in one place.
-</p>
-
----
-
-## 📌 What is UniPath?
-
-UniPath is a full-stack web application built for Pakistani students who are preparing for university admissions. The platform addresses the most common pain points students face — scattered information, confusing merit calculations, and lack of structured entry test preparation — by bringing everything into a single, beautifully designed product.
+UniPath helps students applying to Pakistani universities compare admission requirements, calculate merit using university-specific formulas, and practise for entry tests. The Next.js frontend connects to a Flask API backed by PostgreSQL.
 
 **Who is it for?**
 - FSc / A-Level / O-Level students applying to Pakistani universities
@@ -51,7 +34,7 @@ UniPath is a full-stack web application built for Pakistani students who are pre
 | **Backend** | Python Flask | Lightweight REST API server |
 | **Auth** | PyJWT + bcrypt | Stateless JWT authentication with hashed passwords |
 | **Database** | Supabase (PostgreSQL) | Managed Postgres with 6-module relational schema |
-| **ORM** | psycopg2 (raw SQL) | Direct PostgreSQL queries via stored functions |
+| **Database driver** | psycopg2 (raw SQL) | Direct PostgreSQL queries via stored functions |
 | **Frontend Host** | Vercel | Zero-config Next.js deployment |
 | **Backend Host** | Render | Python web service with auto-deploy from GitHub |
 
